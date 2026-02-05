@@ -52,7 +52,7 @@ satellite-anomaly-detection/
 │   └── telemetry.csv              # Simulated or real telemetry dataset
 │
 ├── notebooks/
-│   ├── Satellite_Telemetry_Anomaly_Detection.ipynb
+│   ├── 01_eda.ipynb
 │       # Full EDA + baseline + ML + deep learning in a single notebook
 │
 ├── app/
@@ -67,7 +67,7 @@ satellite-anomaly-detection/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/satellite-anomaly-detection.git
+git clone https://github.com/its-kanii/satellite-anomaly-detection.git
 cd satellite-anomaly-detection
 ```
 
@@ -80,7 +80,7 @@ pip install -r requirements.txt
 3. **If using notebooks:** Open in Jupyter Notebook or Google Colab:
 
 ```bash
-jupyter notebook notebooks/Satellite_Telemetry_Anomaly_Detection.ipynb
+jupyter notebook notebooks/01_eda.ipynb
 ```
 
 4. **Optional Streamlit dashboard:**
